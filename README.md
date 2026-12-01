@@ -1,25 +1,38 @@
-# yoshi1-1 / ]
+# Hi, I'm Yoshitaka Machida (Yoshi) 👋
 
-### Profile & Background
-- 現場での危機管理・運用経験と、C言語をベースにした低レイヤー・システムプログラミングの学習を融合させた開発に取り組んでいます。
-- **Focus:** Systems Programming, Linux OS Internals, Infrastructure & Reliability, Performance Optimization
+**消防・救助現場の経験 × ソフトウェアエンジニアリング・防災テック**
 
----
-
-### Technical Focus
-- **Languages:** C (C99), Shell Script (Bash)
-- **Tools & Environments:** Linux (Ubuntu), GCC / Clang, Make, GDB / LLDB, Valgrind, AddressSanitizer, Git / GitHub
-- **Key Concepts:** Memory Management, Process/Thread Lifecycle, File Descriptor & I/O Multiplexing, Network Socket Programming
+奈良県広域消防組合にて消防職員として災害現場の最前線および人材育成に従事してきました。現在は東京を拠点に、現場で培った危機管理・災害対応の知見をテクノロジーと掛け合わせ、実社会で機能する防災ソフトウェアやインフラ基盤を構築するために学習・開発を進めています。
 
 ---
 
-### Featured Repositories
-| Project | Description | Highlights |
-|---|---|---|
-| **[get_next_line](リンク)** | ファイル/標準入力から1行ずつ読み出すCライブラリ | staticバッファ管理、複数FD同時読み出し対応、ASan/Valgrindによる完全リークフリー保証 |
-| **[ft_printf](リンク)** | C標準ライブラリ `printf` の再実装 | 可変長引数（`va_list`）のパース、仕様準拠のフォーマット処理 |
-| **[push_swap](リンク)** | 2つのスタックを用いたソートアルゴリズム最適化 | 命令数削減のための貪欲法/クイックソートハイブリッド設計 |
+### 🎯 Current Focus & Learning (現在の学習と取り組み)
+
+* **42 Tokyo (Common Core)**
+  * C言語による低レイヤープログラミング（メモリ管理・アルゴリズム・データ構造）およびPythonによるオブジェクト指向・型安全な設計（`mypy --strict` / `flake8` / `pytest`）をピアラーニング環境で習得中。
+* **ZEN大学 (知能情報社会学部)**
+  * 情報科学、情報理論、AI、線形代数・統計学などの数理的基盤を体系的に学習中。
+* **Drone　(無人航空機・空間情報)**
+  * 二等無人航空機操縦士資格を取得。自律型ドローン物流や災害時の空撮・デジタルツイン活用に向けた技術習得を継続中。
+ * 令和７年度消防防災科学技術賞で奨励賞を受賞した「大規模災害時における広範囲検索活動時の情報管理に関する研究」の実装に向けた技術習得及び防災テック領域でのキャリア形成を模索中。
+---
+
+### 🛠️ Featured Project (開発プロジェクト)
+
+* **[wildfire-alert](https://github.com/yoshi-1-1/wildfire-alert)**
+  * 気象庁（JMA）のアメダス観測データと実効湿度の算出ロジックに基づき、火災予防条例の基準に沿った林野火災の注意報・警報レベルを自動判定するオープンソースPythonツール。
+ 
+---
+
+### 💻 Tech Stack & Tools
+
+* **Languages:** C, Python (3.11+)
+* **Tools & Environment:** Linux / Ubuntu, macOS, Docker, Git / GitHub, Vim, VS Code
+* **Quality & Testing:** `pytest`, `mypy`, `flake8`, `valgrind`, `lldb`
+* **Qualifications:** 二等無人航空機操縦士（国家資格）
 
 ---
 
-### Engineering Philosophy
+### 🔗 Connect & Output
+
+* **Note / X:** ピアラーニングでの学び、ミニマリズム、防災テック・海外の災害テクノロジー動向の要約を発信しています。
