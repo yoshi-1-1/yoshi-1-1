@@ -1,4 +1,4 @@
-# Hi, I'm Yoshitaka Machida (Yoshi) 👋
+# Hi, I'm Yoshi 👋
 
 **消防・救助現場の経験 × ソフトウェアエンジニアリング・防災テック**
 
